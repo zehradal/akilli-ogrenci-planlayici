@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Öğrenci Planlayıcı | Ana Sayfa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="ana-baslik">
+        <div class="container header-icerik">
+            <div class="logo-alan">
+                <h1>Akıllı Öğrenci Planlayıcı</h1>
+                <p class="alt-baslik">Bilişim Sistemleri ve Teknolojileri • Dönem Takip Sistemi</p>
+            </div>
+            <nav aria-label="Ana Navigasyon">
+                <ul class="nav-listesi">
+                    <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+                    <li><a href="dersler.html">Dersler ve Görevler</a></li>
+                    <li><a href="istatistik.html">İstatistik ve Ayarlar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-bolumu">
+            <article class="hero-metin">
+                <h2>Dönem Çalışmalarını Tek Yerden Yönet</h2>
+                <p>Derslerini takip et, haftalık çalışma programını planla ve yaklaşan proje teslimlerini kaçırmadan tamamla.</p>
+                <ul class="ozellik-listesi">
+                    <li>Ders kartlarını JSON verisiyle otomatik listeleme</li>
+                    <li>Görev ekleme, filtreleme ve tamamlanma yüzdesi takibi</li>
+                    <li>Tarayıcı hafızasında (Local Storage) kalıcı veri saklama</li>
+                </ul>
+                <a href="dersler.html" class="btn-birincil">Görevleri Yönetmeye Başla</a>
+            </article>
+            <figure class="hero-gorsel">
+                <img src="images/planlayici.jpg" alt="Dizüstü bilgisayarda web geliştirme ve ders planlama ekranı">
+                <figcaption>2026-2027 Güz Dönemi Akıllı Çalışma Alanı</figcaption>
+            </figure>
+        </section>
+
+        <section class="ozet-kartlar" aria-label="Dönem Özeti">
+            <article class="kart">
+                <h3>Toplam Ders</h3>
+                <p class="buyuk-sayi" id="ozet-ders-sayisi">5</p>
+                <span>Aktif dönem dersi</span>
+            </article>
+            <article class="kart">
+                <h3>Toplam Görev</h3>
+                <p class="buyuk-sayi" id="ozet-gorev-sayisi">0</p>
+                <span>Kayıtlı çalışma görevi</span>
+            </article>
+            <article class="kart">
+                <h3>Tamamlanma Oranı</h3>
+                <p class="buyuk-sayi" id="ozet-tamamlanma">%0</p>
+                <span>Genel ilerleme durumu</span>
+            </article>
+        </section>
+
+        <section class="tablo-bolumu">
+            <h2>Haftalık Örnek Çalışma ve Ders Programı</h2>
+            <div class="tablo-kapsayici">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Gün</th>
+                            <th>Saat</th>
+                            <th>Ders / Etkinlik</th>
+                            <th>Tür</th>
+                            <th>Konum / Not</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Pazartesi</td>
+                            <td>10:00 - 12:50</td>
+                            <td>Web Tasarımı ve Programlama I</td>
+                            <td>Teori + Lab</td>
+                            <td>Bilgisayar Lab 2</td>
+                        </tr>
+                        <tr>
+                            <td>Salı</td>
+                            <td>13:00 - 15:50</td>
+                            <td>Veri Tabanı ve Yönetim Sistemleri</td>
+                            <td>Uygulama</td>
+                            <td>SQL & Normalizasyon</td>
+                        </tr>
+                        <tr>
+                            <td>Çarşamba</td>
+                            <td>09:00 - 11:50</td>
+                            <td>Nesne Yönelimli Programlama</td>
+                            <td>Teori + Lab</td>
+                            <td>Sınıf & Kalıtım Pratiği</td>
+                        </tr>
+                        <tr>
+                            <td>Perşembe</td>
+                            <td>14:00 - 16:50</td>
+                            <td>Sistem Analizi ve Tasarımı</td>
+                            <td>Seminer</td>
+                            <td>Proje Diyagramları</td>
+                        </tr>
+                        <tr>
+                            <td>Cuma</td>
+                            <td>11:00 - 12:50</td>
+                            <td>İşletme ve Bilişim Hukuku</td>
+                            <td>Teori</td>
+                            <td>KVKK ve Bilişim Etiği</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Zehra Dal - 2416G2003 Web Tasarımı ve Programlama I Dönem Projesi</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "kod": "2416G2003",
+    "ad": "Web Tasarımı ve Programlama I",
+    "kredi": 5,
+    "ogretimElemani": "Öğr. Gör. Rajaa Naeem",
+    "kategori": "Yazılım",
+    "renk": "#2563eb",
+    "aciklama": "HTML5, CSS3, JavaScript, DOM manipülasyonu ve Fetch API uygulamaları."
+  },
+  {
+    "id": 2,
+    "kod": "2416G2002",
+    "ad": "Veri Tabanı ve Yönetim Sistemleri",
+    "kredi": 5,
+    "ogretimElemani": "Dr. Öğr. Üyesi Jumana Alhalisi",
+    "kategori": "Veri",
+    "renk": "#059669",
+    "aciklama": "İlişkisel veri tabanı tasarımı, normalizasyon (1NF-3NF) ve SQL sorguları."
+  },
+  {
+    "id": 3,
+    "kod": "2416G2001",
+    "ad": "Nesne Yönelimli Programlama",
+    "kredi": 5,
+    "ogretimElemani": "Dr. Öğr. Üyesi Mehmet Yılmaz",
+    "kategori": "Yazılım",
+    "renk": "#7c3aed",
+    "aciklama": "Sınıflar, nesneler, kalıtım, çok biçimlilik ve modüler kod geliştirme."
+  },
+  {
+    "id": 4,
+    "kod": "2416G2004",
+    "ad": "Sistem Analizi ve Tasarımı",
+    "kredi": 4,
+    "ogretimElemani": "Öğr. Gör. Ayşe Demir",
+    "kategori": "Analiz",
+    "renk": "#d97706",
+    "aciklama": "Gereksinim analizi, iş akış diyagramları ve yazılım yaşam döngüsü."
+  },
+  {
+    "id": 5,
+    "kod": "2416G2005",
+    "ad": "İşletme ve Bilişim Hukuku",
+    "kredi": 3,
+    "ogretimElemani": "Dr. Öğr. Üyesi Canan Kaya",
+    "kategori": "Genel",
+    "renk": "#dc2626",
+    "aciklama": "KVKK, telif hakları, siber güvenlik mevzuatı ve bilişim etiği."
+  }
+]

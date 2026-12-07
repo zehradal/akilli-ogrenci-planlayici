@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Öğrenci Planlayıcı | Dersler ve Görevler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="ana-baslik">
+        <div class="container header-icerik">
+            <div class="logo-alan">
+                <h1>Akıllı Öğrenci Planlayıcı</h1>
+                <p class="alt-baslik">Bilişim Sistemleri ve Teknolojileri • Dönem Takip Sistemi</p>
+            </div>
+            <nav aria-label="Ana Navigasyon">
+                <ul class="nav-listesi">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="dersler.html" class="aktif">Dersler ve Görevler</a></li>
+                    <li><a href="istatistik.html">İstatistik ve Ayarlar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="bolum-kutu">
+            <div class="bolum-ust">
+                <h2>Dönem Dersleri (JSON Veri Kaynağı)</h2>
+                <div class="filtre-alani">
+                    <label for="kategori-filtre">Kategoriye Göre Filtrele:</label>
+                    <select id="kategori-filtre">
+                        <option value="Tümü">Tümü</option>
+                        <option value="Yazılım">Yazılım</option>
+                        <option value="Veri">Veri</option>
+                        <option value="Analiz">Analiz</option>
+                        <option value="Genel">Genel</option>
+                    </select>
+                </div>
+            </div>
+            <p id="json-durum" class="bilgi-mesaji">Ders verileri yükleniyor...</p>
+            <div id="ders-kartlari-listesi" class="kart-izgara"></div>
+        </section>
+
+        <section class="bolum-kutu iki-kolon">
+            <article class="form-karti">
+                <h2>Yeni Görev Ekle</h2>
+                <form id="gorev-formu" novalidate>
+                    <div class="form-grup">
+                        <label for="gorev-baslik">Görev Başlığı *</label>
+                        <input type="text" id="gorev-baslik" placeholder="Örn: Fetch API ödevini tamamla" required>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="gorev-ders">İlgili Ders *</label>
+                        <select id="gorev-ders" required>
+                            <option value="">Ders Seçiniz...</option>
+                            <option value="Web Tasarımı ve Programlama I">Web Tasarımı ve Programlama I</option>
+                            <option value="Veri Tabanı ve Yönetim Sistemleri">Veri Tabanı ve Yönetim Sistemleri</option>
+                            <option value="Nesne Yönelimli Programlama">Nesne Yönelimli Programlama</option>
+                            <option value="Sistem Analizi ve Tasarımı">Sistem Analizi ve Tasarımı</option>
+                            <option value="İşletme ve Bilişim Hukuku">İşletme ve Bilişim Hukuku</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="gorev-tarih">Son Teslim Tarihi *</label>
+                        <input type="date" id="gorev-tarih" required>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="gorev-oncelik">Öncelik Seviyesi</label>
+                        <select id="gorev-oncelik">
+                            <option value="Yüksek">Yüksek</option>
+                            <option value="Orta" selected>Orta</option>
+                            <option value="Düşük">Düşük</option>
+                        </select>
+                    </div>
+
+                    <p id="form-hata" class="hata-mesaji" role="alert"></p>
+                    <button type="submit" class="btn-birincil">Görevi Kaydet</button>
+                </form>
+            </article>
+
+            <article class="liste-karti">
+                <div class="bolum-ust">
+                    <h2>Çalışma Görevlerim</h2>
+                    <select id="gorev-durum-filtre" aria-label="Görev Durumu Filtresi">
+                        <option value="hepsi">Tüm Görevler</option>
+                        <option value="bekleyen">Tamamlanmayanlar</option>
+                        <option value="tamamlanan">Tamamlananlar</option>
+                    </select>
+                </div>
+                <ul id="gorev-listesi" class="gorev-listesi"></ul>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Zehra Dal - 2416G2003 Web Tasarımı ve Programlama I Dönem Projesi</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

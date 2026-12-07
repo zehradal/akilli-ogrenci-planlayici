@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akıllı Öğrenci Planlayıcı | İstatistik ve Ayarlar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="ana-baslik">
+        <div class="container header-icerik">
+            <div class="logo-alan">
+                <h1>Akıllı Öğrenci Planlayıcı</h1>
+                <p class="alt-baslik">Bilişim Sistemleri ve Teknolojileri • Dönem Takip Sistemi</p>
+            </div>
+            <nav aria-label="Ana Navigasyon">
+                <ul class="nav-listesi">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="dersler.html">Dersler ve Görevler</a></li>
+                    <li><a href="istatistik.html" class="aktif">İstatistik ve Ayarlar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="bolum-kutu">
+            <h2>Genel İlerleme ve Başarı Durumu</h2>
+            <p id="istatistik-ozet-metin">Henüz görev eklenmedi.</p>
+            <div class="ilerleme-cubugu-dis" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div id="ilerleme-cubugu-ic" class="ilerleme-cubugu-ic" style="width: 0%;">%0</div>
+            </div>
+
+            <div class="ozet-kartlar">
+                <article class="kart">
+                    <h3>Tamamlanan</h3>
+                    <p class="buyuk-sayi" id="stat-tamamlanan">0</p>
+                    <span>Bitirilen görev</span>
+                </article>
+                <article class="kart">
+                    <h3>Bekleyen</h3>
+                    <p class="buyuk-sayi" id="stat-bekleyen">0</p>
+                    <span>Devam eden görev</span>
+                </article>
+                <article class="kart">
+                    <h3>Haftalık Hedef</h3>
+                    <p class="buyuk-sayi" id="stat-hedef">15 Saat</p>
+                    <span>Kayıtlı çalışma hedefi</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="bolum-kutu">
+            <h2>Kullanıcı Tercihleri (Local Storage)</h2>
+            <form id="ayar-formu" class="ayar-formu">
+                <div class="form-grup">
+                    <label for="tema-secimi">Görünüm Teması</label>
+                    <select id="tema-secimi">
+                        <option value="acik">Açık Tema (Varsayılan)</option>
+                        <option value="koyu">Koyu Tema (Gece Modu)</option>
+                    </select>
+                </div>
+
+                <div class="form-grup">
+                    <label for="haftalik-hedef-input">Haftalık Çalışma Hedefi (Saat)</label>
+                    <input type="number" id="haftalik-hedef-input" min="1" max="80" value="15">
+                </div>
+
+                <div class="buton-grubu">
+                    <button type="submit" class="btn-birincil">Tercihleri Kaydet</button>
+                    <button type="button" id="verileri-sifirla-btn" class="btn-tehlike">Tüm Görevleri Sıfırla</button>
+                </div>
+                <p id="ayar-mesaj" class="basari-mesaji"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Zehra Dal - 2416G2003 Web Tasarımı ve Programlama I Dönem Projesi</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
