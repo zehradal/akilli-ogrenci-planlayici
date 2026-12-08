@@ -22,19 +22,19 @@
   {
     "id": 3,
     "kod": "2416G2001",
-    "ad": "Nesne Yönelimli Programlama",
+    "ad": "İşletim sistemleri",
     "kredi": 5,
-    "ogretimElemani": "Dr. Öğr. Üyesi Mehmet Yılmaz",
+    "ogretimElemani": "Dr. Öğr. Üyesi Elif Mutlu ",
     "kategori": "Yazılım",
     "renk": "#7c3aed",
-    "aciklama": "Sınıflar, nesneler, kalıtım, çok biçimlilik ve modüler kod geliştirme."
+    "aciklama": "Linux, TCP ."
   },
   {
     "id": 4,
     "kod": "2416G2004",
-    "ad": "Sistem Analizi ve Tasarımı",
+    "ad": "Karar Destek Sistemleri",
     "kredi": 4,
-    "ogretimElemani": "Öğr. Gör. Ayşe Demir",
+    "ogretimElemani": "Öğr. Gör. Saman T.",
     "kategori": "Analiz",
     "renk": "#d97706",
     "aciklama": "Gereksinim analizi, iş akış diyagramları ve yazılım yaşam döngüsü."
@@ -42,11 +42,11 @@
   {
     "id": 5,
     "kod": "2416G2005",
-    "ad": "İşletme ve Bilişim Hukuku",
+    "ad": "Bilimsel Araştırma Yöntemleri",
     "kredi": 3,
-    "ogretimElemani": "Dr. Öğr. Üyesi Canan Kaya",
+    "ogretimElemani": "Dr. Öğr. Üyesi Ozge Eren",
     "kategori": "Genel",
     "renk": "#dc2626",
-    "aciklama": "KVKK, telif hakları, siber güvenlik mevzuatı ve bilişim etiği."
+    "aciklama": "Araştırma, yöntem."
   }
 ]

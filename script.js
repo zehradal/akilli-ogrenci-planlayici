@@ -22,40 +22,54 @@ const varsayilanGorevler = [
 
 const yedekDersler = [
     {
+        id: 1,
         kod: "2416G2003",
         ad: "Web Tasarımı ve Programlama I",
-        kategori: "Zorunlu",
         kredi: 5,
-        ogretimElemani: "Dr. Öğr. Üyesi",
+        ogretimElemani: "Öğr. Gör. Rajaa Naeem",
+        kategori: "Yazılım",
         renk: "#2563eb",
-        aciklama: "HTML5, CSS3, JavaScript ve modern arayüz geliştirme temelleri."
+        aciklama: "HTML5, CSS3, JavaScript, DOM manipülasyonu ve Fetch API uygulamaları."
     },
     {
-        kod: "BST201",
+        id: 2,
+        kod: "2416G2002",
         ad: "Veri Tabanı ve Yönetim Sistemleri",
-        kategori: "Zorunlu",
         kredi: 5,
-        ogretimElemani: "Dr. Öğr. Üyesi",
+        ogretimElemani: "Dr. Öğr. Üyesi Jumana Alhalisi",
+        kategori: "Veri",
         renk: "#059669",
-        aciklama: "İlişkisel veri tabanı tasarımı, normalizasyon ve SQL sorgulama."
+        aciklama: "İlişkisel veri tabanı tasarımı, normalizasyon (1NF-3NF) ve SQL sorguları."
     },
     {
-        kod: "BST205",
-        ad: "Nesne Yönelimli Programlama",
-        kategori: "Zorunlu",
-        kredi: 6,
-        ogretimElemani: "Dr. Öğr. Üyesi",
+        id: 3,
+        kod: "2416G2001",
+        ad: "İşletim Sistemleri",
+        kredi: 5,
+        ogretimElemani: "Dr. Öğr. Üyesi Elif Mutlu",
+        kategori: "Yazılım",
         renk: "#7c3aed",
-        aciklama: "Sınıf yapıları, kalıtım, çok biçimlilik ve modüler yazılım geliştirme."
+        aciklama: "Linux, TCP."
     },
     {
-        kod: "BST211",
-        ad: "İşletim Sistemleri ve Ağ Temelleri",
-        kategori: "Seçmeli",
+        id: 4,
+        kod: "2416G2004",
+        ad: "Karar Destek Sistemleri",
         kredi: 4,
-        ogretimElemani: "Öğr. Gör.",
+        ogretimElemani: "Öğr. Gör. Saman T.",
+        kategori: "Analiz",
         renk: "#d97706",
-        aciklama: "Süreç yönetimi, bellek mimarisi ve temel ağ protokolleri."
+        aciklama: "Gereksinim analizi, iş akış diyagramları ve yazılım yaşam döngüsü."
+    },
+    {
+        id: 5,
+        kod: "2416G2005",
+        ad: "Bilimsel Araştırma Yöntemleri",
+        kredi: 3,
+        ogretimElemani: "Dr. Öğr. Üyesi Ozge Eren",
+        kategori: "Genel",
+        renk: "#dc2626",
+        aciklama: "Araştırma, yöntem."
     }
 ];
 
