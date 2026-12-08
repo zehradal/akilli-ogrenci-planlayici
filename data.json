@@ -22,12 +22,12 @@
   {
     "id": 3,
     "kod": "2416G2001",
-    "ad": "İşletim sistemleri",
+    "ad": "İşletim Sistemleri",
     "kredi": 5,
-    "ogretimElemani": "Dr. Öğr. Üyesi Elif Mutlu ",
+    "ogretimElemani": "Dr. Öğr. Üyesi Elif Mutlu",
     "kategori": "Yazılım",
     "renk": "#7c3aed",
-    "aciklama": "Linux, TCP ."
+    "aciklama": "Süreç yönetimi, bellek tahsisi, dosya sistemleri ve Linux terminal uygulamaları."
   },
   {
     "id": 4,
@@ -37,7 +37,7 @@
     "ogretimElemani": "Öğr. Gör. Saman T.",
     "kategori": "Analiz",
     "renk": "#d97706",
-    "aciklama": "Gereksinim analizi, iş akış diyagramları ve yazılım yaşam döngüsü."
+    "aciklama": "Yönetsel karar modelleri, veri analizi ve iş zekası raporlama süreçleri."
   },
   {
     "id": 5,
@@ -47,6 +47,6 @@
     "ogretimElemani": "Dr. Öğr. Üyesi Ozge Eren",
     "kategori": "Genel",
     "renk": "#dc2626",
-    "aciklama": "Araştırma, yöntem."
+    "aciklama": "Akademik literatür taraması, araştırma tasarımı ve bilimsel raporlama."
   }
 ]

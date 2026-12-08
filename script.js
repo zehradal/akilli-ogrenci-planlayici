@@ -49,7 +49,7 @@ const yedekDersler = [
         ogretimElemani: "Dr. Öğr. Üyesi Elif Mutlu",
         kategori: "Yazılım",
         renk: "#7c3aed",
-        aciklama: "Linux, TCP."
+        aciklama: "Süreç yönetimi, bellek tahsisi, dosya sistemleri ve Linux terminal uygulamaları."
     },
     {
         id: 4,
@@ -59,7 +59,7 @@ const yedekDersler = [
         ogretimElemani: "Öğr. Gör. Saman T.",
         kategori: "Analiz",
         renk: "#d97706",
-        aciklama: "Gereksinim analizi, iş akış diyagramları ve yazılım yaşam döngüsü."
+        aciklama: "Yönetsel karar modelleri, veri analizi ve iş zekası raporlama süreçleri."
     },
     {
         id: 5,
@@ -69,7 +69,7 @@ const yedekDersler = [
         ogretimElemani: "Dr. Öğr. Üyesi Ozge Eren",
         kategori: "Genel",
         renk: "#dc2626",
-        aciklama: "Araştırma, yöntem."
+        aciklama: "Akademik literatür taraması, araştırma tasarımı ve bilimsel raporlama."
     }
 ];
 
@@ -114,11 +114,15 @@ async function dersleriYukle() {
             throw new Error(`HTTP Hatası: ${yanit.status}`);
         }
         tumDersler = await yanit.json();
-        durumMetni.textContent = `Toplam ${tumDersler.length} ders başarıyla yüklendi.`;
+        if (durumMetni) {
+            durumMetni.textContent = `Toplam ${tumDersler.length} ders JSON kaynağından başarıyla yüklendi.`;
+        }
         dersKartlariniCiz(tumDersler);
     } catch (hata) {
         tumDersler = [...yedekDersler];
-        durumMetni.textContent = `Toplam ${tumDersler.length} ders yüklendi.`;
+        if (durumMetni) {
+            durumMetni.textContent = "Yerel dosya protokolü (file://) nedeniyle yedek ders verisi yüklendi.";
+        }
         dersKartlariniCiz(tumDersler);
     }
 }
@@ -215,6 +219,7 @@ function ozetVeIstatistikGuncelle() {
     if (ozetTamamlanmaEl) ozetTamamlanmaEl.textContent = `%${yuzde}`;
 
     const cubukIc = document.getElementById("ilerleme-cubugu-ic");
+    const cubukDis = document.querySelector(".ilerleme-cubugu-dis");
     const ozetMetin = document.getElementById("istatistik-ozet-metin");
     const statTamamlanan = document.getElementById("stat-tamamlanan");
     const statBekleyen = document.getElementById("stat-bekleyen");
@@ -223,6 +228,9 @@ function ozetVeIstatistikGuncelle() {
     if (cubukIc) {
         cubukIc.style.width = `${yuzde}%`;
         cubukIc.textContent = `%${yuzde}`;
+    }
+    if (cubukDis) {
+        cubukDis.setAttribute("aria-valuenow", yuzde);
     }
     if (ozetMetin) {
         ozetMetin.textContent = `Toplam ${toplam} görevden ${tamamlanan} tanesi tamamlandı.`;
@@ -318,6 +326,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (sifirlaBtn) {
         sifirlaBtn.addEventListener("click", () => {
             localStorage.removeItem(GOREV_STORAGE_KEY);
+            gorevleriListele();
             ozetVeIstatistikGuncelle();
             const mesajEl = document.getElementById("ayar-mesaj");
             if (mesajEl) mesajEl.textContent = "Görev listesi varsayılan haline sıfırlandı.";
